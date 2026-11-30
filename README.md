@@ -35,7 +35,7 @@ A flat plate/tool is produced with:
 - A smooth four-lobed outer profile
 - Four circular through-holes
 - One central toothed through-opening
-- Uniform thickness
+- Uniform thickness.
 
 ## Output
 <img width="1188" height="626" alt="Screenshot 2026-11-30 151448" src="https://github.com/user-attachments/assets/cc5661c7-ba6c-44e0-ad77-4ee5a542fdaa" />
